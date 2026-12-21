@@ -1,0 +1,143 @@
+{
+  "generatedAt": "2026-12-21T19:46:20.221Z",
+  "timezone": "America/Chicago",
+  "today": "2026-12-21",
+  "weekday": "Monday",
+  "household": {
+    "dad": "Corey",
+    "child": "Serenity",
+    "childAge": 7,
+    "school": "Siegrist Elementary",
+    "dog": "Rocky"
+  },
+  "dayMode": "winter_break",
+  "dayModeLabel": "Winter Break",
+  "library": {
+    "status": "unknown",
+    "headline": "Next library day unknown — tap to set",
+    "books": [
+      {
+        "id": "book-1",
+        "title": "Library book 1",
+        "returned": false
+      },
+      {
+        "id": "book-2",
+        "title": "Library book 2",
+        "returned": false
+      }
+    ],
+    "returnedCount": 0,
+    "nextLibraryDay": null
+  },
+  "school": {
+    "isSchoolDay": false,
+    "todaySpecial": "Winter Break",
+    "breakCountdown": "Classes resume in 15 days",
+    "nextNoSchool": {
+      "date": "2026-12-21",
+      "title": "Winter Break",
+      "childcare": "home_with_dad",
+      "childcareLabel": "Home with Dad"
+    }
+  },
+  "morningPack": {
+    "items": [
+      {
+        "id": "water",
+        "label": "Water bottle",
+        "checked": false
+      },
+      {
+        "id": "snack",
+        "label": "Peanut-free snack",
+        "checked": false
+      },
+      {
+        "id": "folder",
+        "label": "Orange folder",
+        "checked": false
+      }
+    ],
+    "checked": 0,
+    "total": 3
+  },
+  "landingSpot": {
+    "complete": false,
+    "skippedToday": true,
+    "checked": 0,
+    "total": 4,
+    "streak": 4,
+    "last5": [
+      {
+        "date": "2026-12-17",
+        "weekday": "Thu",
+        "state": "done"
+      },
+      {
+        "date": "2026-12-18",
+        "weekday": "Fri",
+        "state": "done"
+      },
+      {
+        "date": "2026-12-19",
+        "weekday": "Sat",
+        "state": "skipped"
+      },
+      {
+        "date": "2026-12-20",
+        "weekday": "Sun",
+        "state": "skipped"
+      },
+      {
+        "date": "2026-12-21",
+        "weekday": "Mon",
+        "state": "skipped"
+      }
+    ]
+  },
+  "rocky": {
+    "morningFeed": false,
+    "eveningFeed": false,
+    "walk": false,
+    "freshWater": false,
+    "careNote": "",
+    "doneCount": 0,
+    "total": 4
+  },
+  "shopping": {
+    "openCount": 4
+  },
+  "glance": [
+    {
+      "id": "mode",
+      "label": "Day mode",
+      "value": "Winter Break"
+    },
+    {
+      "id": "library",
+      "label": "Library",
+      "value": "Next library day unknown — tap to set"
+    },
+    {
+      "id": "pack",
+      "label": "Morning pack",
+      "value": "0/3"
+    },
+    {
+      "id": "landing",
+      "label": "Landing spot",
+      "value": "Skipped today"
+    },
+    {
+      "id": "rocky",
+      "label": "Rocky",
+      "value": "0/4 care"
+    },
+    {
+      "id": "shop",
+      "label": "Shopping",
+      "value": "4 open"
+    }
+  ]
+}
